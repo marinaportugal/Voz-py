@@ -1,0 +1,6 @@
+Arquivo de teste
+
+Este é um arquivo TXT para testar o aplicativo.
+Ele contém várias linhas de texto.
+O programa deve conseguir abrir este arquivo e ler todo o conteúdo em voz alta.
+Fim do teste.
